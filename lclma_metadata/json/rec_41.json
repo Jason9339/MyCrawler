@@ -1,0 +1,22 @@
+{
+  "rec": "41",
+  "id": 3215,
+  "collection": "lclma",
+  "url": "https://contentdm.lib.nccu.edu.tw/digital/collection/lclma/id/3215/rec/41",
+  "primary_title": "ccl_lcl_hw_00043_0003_i",
+  "compound_item_count": 1,
+  "compound_item_ids": [
+    3215
+  ],
+  "first_info_id_by_rule": 3214,
+  "object_detail_metadata": {},
+  "pages": [
+    {
+      "page_index": 0,
+      "url_id": 3215,
+      "info_id": 3214,
+      "item_description": {}
+    }
+  ],
+  "singleitem_api_raw": null
+}
