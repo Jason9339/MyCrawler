@@ -1,0 +1,1352 @@
+{
+  "total_variant_occurrences": 26607,
+  "unique_variant_pairs": 269,
+  "unique_variant_characters": 261,
+  "mappings": [
+    {
+      "variant": "爲",
+      "standard": "為",
+      "count": 8191
+    },
+    {
+      "variant": "敎",
+      "standard": "教",
+      "count": 3922
+    },
+    {
+      "variant": "裏",
+      "standard": "裡",
+      "count": 1713
+    },
+    {
+      "variant": "祇",
+      "standard": "只",
+      "count": 1133
+    },
+    {
+      "variant": "着",
+      "standard": "著",
+      "count": 1009
+    },
+    {
+      "variant": "卽",
+      "standard": "即",
+      "count": 989
+    },
+    {
+      "variant": "眞",
+      "standard": "真",
+      "count": 944
+    },
+    {
+      "variant": "靑",
+      "standard": "青",
+      "count": 636
+    },
+    {
+      "variant": "硏",
+      "standard": "研",
+      "count": 613
+    },
+    {
+      "variant": "淸",
+      "standard": "清",
+      "count": 606
+    },
+    {
+      "variant": "囘",
+      "standard": "回",
+      "count": 558
+    },
+    {
+      "variant": "却",
+      "standard": "卻",
+      "count": 492
+    },
+    {
+      "variant": "擧",
+      "standard": "舉",
+      "count": 423
+    },
+    {
+      "variant": "値",
+      "standard": "值",
+      "count": 403
+    },
+    {
+      "variant": "尙",
+      "standard": "尚",
+      "count": 368
+    },
+    {
+      "variant": "吿",
+      "standard": "告",
+      "count": 342
+    },
+    {
+      "variant": "箇",
+      "standard": "個",
+      "count": 318
+    },
+    {
+      "variant": "衆",
+      "standard": "眾",
+      "count": 315
+    },
+    {
+      "variant": "旣",
+      "standard": "既",
+      "count": 314
+    },
+    {
+      "variant": "够",
+      "standard": "夠",
+      "count": 276
+    },
+    {
+      "variant": "衞",
+      "standard": "衛",
+      "count": 265
+    },
+    {
+      "variant": "羣",
+      "standard": "群",
+      "count": 210
+    },
+    {
+      "variant": "份",
+      "standard": "分",
+      "count": 176
+    },
+    {
+      "variant": "槪",
+      "standard": "概",
+      "count": 169
+    },
+    {
+      "variant": "僞",
+      "standard": "偽",
+      "count": 93
+    },
+    {
+      "variant": "鄕",
+      "standard": "鄉",
+      "count": 84
+    },
+    {
+      "variant": "册",
+      "standard": "冊",
+      "count": 80
+    },
+    {
+      "variant": "意",
+      "standard": "義",
+      "count": 80
+    },
+    {
+      "variant": "毁",
+      "standard": "毀",
+      "count": 74
+    },
+    {
+      "variant": "秘",
+      "standard": "祕",
+      "count": 72
+    },
+    {
+      "variant": "黄",
+      "standard": "黃",
+      "count": 71
+    },
+    {
+      "variant": "駡",
+      "standard": "罵",
+      "count": 70
+    },
+    {
+      "variant": "佈",
+      "standard": "布",
+      "count": 68
+    },
+    {
+      "variant": "鎭",
+      "standard": "鎮",
+      "count": 68
+    },
+    {
+      "variant": "愼",
+      "standard": "慎",
+      "count": 66
+    },
+    {
+      "variant": "啓",
+      "standard": "啟",
+      "count": 58
+    },
+    {
+      "variant": "拏",
+      "standard": "拿",
+      "count": 58
+    },
+    {
+      "variant": "敍",
+      "standard": "敘",
+      "count": 56
+    },
+    {
+      "variant": "佔",
+      "standard": "占",
+      "count": 54
+    },
+    {
+      "variant": "脚",
+      "standard": "腳",
+      "count": 51
+    },
+    {
+      "variant": "廸",
+      "standard": "迪",
+      "count": 44
+    },
+    {
+      "variant": "倂",
+      "standard": "併",
+      "count": 38
+    },
+    {
+      "variant": "于",
+      "standard": "於",
+      "count": 37
+    },
+    {
+      "variant": "刼",
+      "standard": "劫",
+      "count": 35
+    },
+    {
+      "variant": "釆",
+      "standard": "采",
+      "count": 30
+    },
+    {
+      "variant": "顚",
+      "standard": "顛",
+      "count": 30
+    },
+    {
+      "variant": "漑",
+      "standard": "溉",
+      "count": 29
+    },
+    {
+      "variant": "偸",
+      "standard": "偷",
+      "count": 29
+    },
+    {
+      "variant": "鷄",
+      "standard": "雞",
+      "count": 25
+    },
+    {
+      "variant": "罷",
+      "standard": "吧",
+      "count": 21
+    },
+    {
+      "variant": "滙",
+      "standard": "匯",
+      "count": 19
+    },
+    {
+      "variant": "粤",
+      "standard": "粵",
+      "count": 18
+    },
+    {
+      "variant": "鈎",
+      "standard": "鉤",
+      "count": 17
+    },
+    {
+      "variant": "携",
+      "standard": "攜",
+      "count": 16
+    },
+    {
+      "variant": "汚",
+      "standard": "汙",
+      "count": 16
+    },
+    {
+      "variant": "峯",
+      "standard": "峰",
+      "count": 15
+    },
+    {
+      "variant": "烟",
+      "standard": "煙",
+      "count": 15
+    },
+    {
+      "variant": "刋",
+      "standard": "刊",
+      "count": 15
+    },
+    {
+      "variant": "克",
+      "standard": "喀",
+      "count": 15
+    },
+    {
+      "variant": "倣",
+      "standard": "仿",
+      "count": 15
+    },
+    {
+      "variant": "犂",
+      "standard": "犁",
+      "count": 15
+    },
+    {
+      "variant": "寃",
+      "standard": "冤",
+      "count": 14
+    },
+    {
+      "variant": "廻",
+      "standard": "迴",
+      "count": 14
+    },
+    {
+      "variant": "羗",
+      "standard": "羌",
+      "count": 14
+    },
+    {
+      "variant": "鬭",
+      "standard": "鬥",
+      "count": 14
+    },
+    {
+      "variant": "礮",
+      "standard": "砲",
+      "count": 12
+    },
+    {
+      "variant": "汚",
+      "standard": "污",
+      "count": 12
+    },
+    {
+      "variant": "冲",
+      "standard": "沖",
+      "count": 12
+    },
+    {
+      "variant": "効",
+      "standard": "效",
+      "count": 11
+    },
+    {
+      "variant": "淡",
+      "standard": "氮",
+      "count": 11
+    },
+    {
+      "variant": "櫈",
+      "standard": "凳",
+      "count": 11
+    },
+    {
+      "variant": "舖",
+      "standard": "鋪",
+      "count": 10
+    },
+    {
+      "variant": "塡",
+      "standard": "填",
+      "count": 10
+    },
+    {
+      "variant": "鎗",
+      "standard": "槍",
+      "count": 10
+    },
+    {
+      "variant": "濶",
+      "standard": "闊",
+      "count": 9
+    },
+    {
+      "variant": "燄",
+      "standard": "焰",
+      "count": 9
+    },
+    {
+      "variant": "揷",
+      "standard": "插",
+      "count": 9
+    },
+    {
+      "variant": "沈",
+      "standard": "沉",
+      "count": 9
+    },
+    {
+      "variant": "屛",
+      "standard": "屏",
+      "count": 9
+    },
+    {
+      "variant": "嘅",
+      "standard": "慨",
+      "count": 9
+    },
+    {
+      "variant": "崙",
+      "standard": "倫",
+      "count": 8
+    },
+    {
+      "variant": "躭",
+      "standard": "耽",
+      "count": 8
+    },
+    {
+      "variant": "躱",
+      "standard": "躲",
+      "count": 8
+    },
+    {
+      "variant": "撑",
+      "standard": "撐",
+      "count": 8
+    },
+    {
+      "variant": "氷",
+      "standard": "冰",
+      "count": 8
+    },
+    {
+      "variant": "楡",
+      "standard": "榆",
+      "count": 7
+    },
+    {
+      "variant": "燬",
+      "standard": "毀",
+      "count": 7
+    },
+    {
+      "variant": "纒",
+      "standard": "纏",
+      "count": 7
+    },
+    {
+      "variant": "聯",
+      "standard": "連",
+      "count": 6
+    },
+    {
+      "variant": "凑",
+      "standard": "湊",
+      "count": 6
+    },
+    {
+      "variant": "玆",
+      "standard": "茲",
+      "count": 6
+    },
+    {
+      "variant": "删",
+      "standard": "刪",
+      "count": 6
+    },
+    {
+      "variant": "髴",
+      "standard": "彷彿",
+      "count": 6
+    },
+    {
+      "variant": "鑛",
+      "standard": "礦",
+      "count": 6
+    },
+    {
+      "variant": "鰥",
+      "standard": "瘝",
+      "count": 6
+    },
+    {
+      "variant": "絃",
+      "standard": "弦",
+      "count": 5
+    },
+    {
+      "variant": "喩",
+      "standard": "喻",
+      "count": 5
+    },
+    {
+      "variant": "鋩",
+      "standard": "芒",
+      "count": 5
+    },
+    {
+      "variant": "龎",
+      "standard": "龐",
+      "count": 5
+    },
+    {
+      "variant": "舘",
+      "standard": "館",
+      "count": 5
+    },
+    {
+      "variant": "况",
+      "standard": "況",
+      "count": 5
+    },
+    {
+      "variant": "纔",
+      "standard": "才",
+      "count": 4
+    },
+    {
+      "variant": "荆",
+      "standard": "荊",
+      "count": 4
+    },
+    {
+      "variant": "曁",
+      "standard": "暨",
+      "count": 4
+    },
+    {
+      "variant": "游",
+      "standard": "遊",
+      "count": 4
+    },
+    {
+      "variant": "賬",
+      "standard": "帳",
+      "count": 4
+    },
+    {
+      "variant": "靈",
+      "standard": "露",
+      "count": 4
+    },
+    {
+      "variant": "墻",
+      "standard": "牆",
+      "count": 4
+    },
+    {
+      "variant": "狥",
+      "standard": "循",
+      "count": 4
+    },
+    {
+      "variant": "注",
+      "standard": "註",
+      "count": 3
+    },
+    {
+      "variant": "踪",
+      "standard": "踨",
+      "count": 3
+    },
+    {
+      "variant": "厦",
+      "standard": "廈",
+      "count": 3
+    },
+    {
+      "variant": "皐",
+      "standard": "皋",
+      "count": 3
+    },
+    {
+      "variant": "週",
+      "standard": "周",
+      "count": 3
+    },
+    {
+      "variant": "菓",
+      "standard": "果",
+      "count": 3
+    },
+    {
+      "variant": "碱",
+      "standard": "鹼",
+      "count": 3
+    },
+    {
+      "variant": "紆",
+      "standard": "迂",
+      "count": 3
+    },
+    {
+      "variant": "鬬",
+      "standard": "鬥",
+      "count": 3
+    },
+    {
+      "variant": "飄",
+      "standard": "漂",
+      "count": 3
+    },
+    {
+      "variant": "贊",
+      "standard": "讚",
+      "count": 3
+    },
+    {
+      "variant": "磅",
+      "standard": "鎊",
+      "count": 3
+    },
+    {
+      "variant": "祗",
+      "standard": "只",
+      "count": 3
+    },
+    {
+      "variant": "枝",
+      "standard": "支",
+      "count": 3
+    },
+    {
+      "variant": "著",
+      "standard": "著",
+      "count": 3
+    },
+    {
+      "variant": "舍",
+      "standard": "捨",
+      "count": 3
+    },
+    {
+      "variant": "爭",
+      "standard": "掙",
+      "count": 3
+    },
+    {
+      "variant": "髣",
+      "standard": "彷",
+      "count": 3
+    },
+    {
+      "variant": "髴",
+      "standard": "彿",
+      "count": 3
+    },
+    {
+      "variant": "揑",
+      "standard": "捏",
+      "count": 3
+    },
+    {
+      "variant": "姹",
+      "standard": "奼",
+      "count": 3
+    },
+    {
+      "variant": "恒",
+      "standard": "恆",
+      "count": 2
+    },
+    {
+      "variant": "彼",
+      "standard": "被",
+      "count": 2
+    },
+    {
+      "variant": "活",
+      "standard": "況",
+      "count": 2
+    },
+    {
+      "variant": "抱",
+      "standard": "把",
+      "count": 2
+    },
+    {
+      "variant": "搖",
+      "standard": "謠",
+      "count": 2
+    },
+    {
+      "variant": "襍",
+      "standard": "雜",
+      "count": 2
+    },
+    {
+      "variant": "志",
+      "standard": "誌",
+      "count": 2
+    },
+    {
+      "variant": "兪",
+      "standard": "俞",
+      "count": 2
+    },
+    {
+      "variant": "剌",
+      "standard": "拉",
+      "count": 2
+    },
+    {
+      "variant": "湼",
+      "standard": "涅",
+      "count": 2
+    },
+    {
+      "variant": "莫",
+      "standard": "墨",
+      "count": 2
+    },
+    {
+      "variant": "碍",
+      "standard": "礙",
+      "count": 2
+    },
+    {
+      "variant": "癡",
+      "standard": "痴",
+      "count": 2
+    },
+    {
+      "variant": "儍",
+      "standard": "傻",
+      "count": 2
+    },
+    {
+      "variant": "麕",
+      "standard": "麇",
+      "count": 2
+    },
+    {
+      "variant": "贜",
+      "standard": "贓",
+      "count": 2
+    },
+    {
+      "variant": "亘",
+      "standard": "亙",
+      "count": 2
+    },
+    {
+      "variant": "蔴",
+      "standard": "麻",
+      "count": 2
+    },
+    {
+      "variant": "覩",
+      "standard": "睹",
+      "count": 2
+    },
+    {
+      "variant": "銷",
+      "standard": "消",
+      "count": 2
+    },
+    {
+      "variant": "怱",
+      "standard": "匆匆",
+      "count": 2
+    },
+    {
+      "variant": "泛",
+      "standard": "氾",
+      "count": 2
+    },
+    {
+      "variant": "蘊",
+      "standard": "藴",
+      "count": 2
+    },
+    {
+      "variant": "砲",
+      "standard": "炮",
+      "count": 2
+    },
+    {
+      "variant": "暴",
+      "standard": "爆",
+      "count": 2
+    },
+    {
+      "variant": "覊",
+      "standard": "羈",
+      "count": 2
+    },
+    {
+      "variant": "那",
+      "standard": "哪",
+      "count": 2
+    },
+    {
+      "variant": "榦",
+      "standard": "幹",
+      "count": 2
+    },
+    {
+      "variant": "鯾",
+      "standard": "鯁",
+      "count": 2
+    },
+    {
+      "variant": "迹",
+      "standard": "跡",
+      "count": 2
+    },
+    {
+      "variant": "際",
+      "standard": "險",
+      "count": 2
+    },
+    {
+      "variant": "担",
+      "standard": "擔",
+      "count": 2
+    },
+    {
+      "variant": "紙",
+      "standard": "只",
+      "count": 2
+    },
+    {
+      "variant": "肯",
+      "standard": "背",
+      "count": 2
+    },
+    {
+      "variant": "意",
+      "standard": "意義",
+      "count": 2
+    },
+    {
+      "variant": "凟",
+      "standard": "瀆",
+      "count": 2
+    },
+    {
+      "variant": "輙",
+      "standard": "輒",
+      "count": 2
+    },
+    {
+      "variant": "灣",
+      "standard": "彎",
+      "count": 2
+    },
+    {
+      "variant": "狠",
+      "standard": "很",
+      "count": 2
+    },
+    {
+      "variant": "順",
+      "standard": "須",
+      "count": 2
+    },
+    {
+      "variant": "穉",
+      "standard": "稚",
+      "count": 2
+    },
+    {
+      "variant": "痧",
+      "standard": "砂",
+      "count": 2
+    },
+    {
+      "variant": "刧",
+      "standard": "劫",
+      "count": 2
+    },
+    {
+      "variant": "意",
+      "standard": "投",
+      "count": 2
+    },
+    {
+      "variant": "怱",
+      "standard": "匆",
+      "count": 2
+    },
+    {
+      "variant": "匆",
+      "standard": "怱",
+      "count": 2
+    },
+    {
+      "variant": "聳",
+      "standard": "慫",
+      "count": 2
+    },
+    {
+      "variant": "蘇",
+      "standard": "甦",
+      "count": 2
+    },
+    {
+      "variant": "巳",
+      "standard": "己",
+      "count": 2
+    },
+    {
+      "variant": "愿",
+      "standard": "願",
+      "count": 1
+    },
+    {
+      "variant": "宛",
+      "standard": "婉",
+      "count": 1
+    },
+    {
+      "variant": "、",
+      "standard": "、為",
+      "count": 1
+    },
+    {
+      "variant": "橱",
+      "standard": "櫥",
+      "count": 1
+    },
+    {
+      "variant": "隣",
+      "standard": "鄰",
+      "count": 1
+    },
+    {
+      "variant": "夾",
+      "standard": "浹",
+      "count": 1
+    },
+    {
+      "variant": "爾",
+      "standard": "耳",
+      "count": 1
+    },
+    {
+      "variant": "臘",
+      "standard": "蠟",
+      "count": 1
+    },
+    {
+      "variant": "汗",
+      "standard": "罕",
+      "count": 1
+    },
+    {
+      "variant": "亞",
+      "standard": "阿",
+      "count": 1
+    },
+    {
+      "variant": "挿",
+      "standard": "插",
+      "count": 1
+    },
+    {
+      "variant": "踪",
+      "standard": "蹤",
+      "count": 1
+    },
+    {
+      "variant": "窼",
+      "standard": "窠",
+      "count": 1
+    },
+    {
+      "variant": "美",
+      "standard": "英",
+      "count": 1
+    },
+    {
+      "variant": "拚",
+      "standard": "拼",
+      "count": 1
+    },
+    {
+      "variant": "濱",
+      "standard": "賓",
+      "count": 1
+    },
+    {
+      "variant": "感",
+      "standard": "威",
+      "count": 1
+    },
+    {
+      "variant": "抵",
+      "standard": "砥",
+      "count": 1
+    },
+    {
+      "variant": "袴",
+      "standard": "褲",
+      "count": 1
+    },
+    {
+      "variant": "來",
+      "standard": "未",
+      "count": 1
+    },
+    {
+      "variant": "厩",
+      "standard": "廄",
+      "count": 1
+    },
+    {
+      "variant": "底",
+      "standard": "柢",
+      "count": 1
+    },
+    {
+      "variant": "像",
+      "standard": "象",
+      "count": 1
+    },
+    {
+      "variant": "礴",
+      "standard": "礡",
+      "count": 1
+    },
+    {
+      "variant": "偪",
+      "standard": "逼",
+      "count": 1
+    },
+    {
+      "variant": "緜",
+      "standard": "綿",
+      "count": 1
+    },
+    {
+      "variant": "贋",
+      "standard": "贗",
+      "count": 1
+    },
+    {
+      "variant": "應",
+      "standard": "醫",
+      "count": 1
+    },
+    {
+      "variant": "愈",
+      "standard": "癒",
+      "count": 1
+    },
+    {
+      "variant": "溶",
+      "standard": "鎔",
+      "count": 1
+    },
+    {
+      "variant": "咤",
+      "standard": "吒",
+      "count": 1
+    },
+    {
+      "variant": "跨",
+      "standard": "誇",
+      "count": 1
+    },
+    {
+      "variant": "咏",
+      "standard": "詠",
+      "count": 1
+    },
+    {
+      "variant": "伯",
+      "standard": "伯倫",
+      "count": 1
+    },
+    {
+      "variant": "輭",
+      "standard": "軟",
+      "count": 1
+    },
+    {
+      "variant": "咀",
+      "standard": "詛",
+      "count": 1
+    },
+    {
+      "variant": "返",
+      "standard": "反",
+      "count": 1
+    },
+    {
+      "variant": "尅",
+      "standard": "剋",
+      "count": 1
+    },
+    {
+      "variant": "將",
+      "standard": "講",
+      "count": 1
+    },
+    {
+      "variant": "的",
+      "standard": "是",
+      "count": 1
+    },
+    {
+      "variant": "盪",
+      "standard": "蕩",
+      "count": 1
+    },
+    {
+      "variant": "似",
+      "standard": "以",
+      "count": 1
+    },
+    {
+      "variant": "醇",
+      "standard": "純",
+      "count": 1
+    },
+    {
+      "variant": "邱",
+      "standard": "丘",
+      "count": 1
+    },
+    {
+      "variant": "嚐",
+      "standard": "嘗",
+      "count": 1
+    },
+    {
+      "variant": "漫",
+      "standard": "謾",
+      "count": 1
+    },
+    {
+      "variant": "粧",
+      "standard": "妝",
+      "count": 1
+    },
+    {
+      "variant": "斾",
+      "standard": "旆",
+      "count": 1
+    },
+    {
+      "variant": "改",
+      "standard": "政",
+      "count": 1
+    },
+    {
+      "variant": "渠",
+      "standard": "榘",
+      "count": 1
+    },
+    {
+      "variant": "蜓",
+      "standard": "蜒",
+      "count": 1
+    },
+    {
+      "variant": "各",
+      "standard": "名",
+      "count": 1
+    },
+    {
+      "variant": "義",
+      "standard": "意",
+      "count": 1
+    },
+    {
+      "variant": "蠭",
+      "standard": "蜂",
+      "count": 1
+    },
+    {
+      "variant": "鉢",
+      "standard": "缽",
+      "count": 1
+    },
+    {
+      "variant": "棹",
+      "standard": "桌",
+      "count": 1
+    },
+    {
+      "variant": "剗",
+      "standard": "剷",
+      "count": 1
+    },
+    {
+      "variant": "睛",
+      "standard": "晴",
+      "count": 1
+    },
+    {
+      "variant": "囘",
+      "standard": "回回",
+      "count": 1
+    },
+    {
+      "variant": "燉",
+      "standard": "敦",
+      "count": 1
+    },
+    {
+      "variant": "‧",
+      "standard": "、",
+      "count": 1
+    },
+    {
+      "variant": "遂",
+      "standard": "逐",
+      "count": 1
+    },
+    {
+      "variant": "階",
+      "standard": "級",
+      "count": 1
+    },
+    {
+      "variant": "糢",
+      "standard": "模",
+      "count": 1
+    },
+    {
+      "variant": "遺",
+      "standard": "貽",
+      "count": 1
+    },
+    {
+      "variant": "滑",
+      "standard": "猾",
+      "count": 1
+    },
+    {
+      "variant": "飈",
+      "standard": "飆",
+      "count": 1
+    },
+    {
+      "variant": "臂",
+      "standard": "譬",
+      "count": 1
+    },
+    {
+      "variant": "域",
+      "standard": "城",
+      "count": 1
+    },
+    {
+      "variant": "刹",
+      "standard": "剎",
+      "count": 1
+    },
+    {
+      "variant": "弔",
+      "standard": "吊",
+      "count": 1
+    },
+    {
+      "variant": "嘉",
+      "standard": "加",
+      "count": 1
+    },
+    {
+      "variant": "奪",
+      "standard": "奮",
+      "count": 1
+    },
+    {
+      "variant": "問",
+      "standard": "間",
+      "count": 1
+    },
+    {
+      "variant": "人",
+      "standard": "入",
+      "count": 1
+    },
+    {
+      "variant": "蒼",
+      "standard": "倉",
+      "count": 1
+    },
+    {
+      "variant": "溜",
+      "standard": "餾",
+      "count": 1
+    },
+    {
+      "variant": "道",
+      "standard": "盜",
+      "count": 1
+    },
+    {
+      "variant": "江",
+      "standard": "為",
+      "count": 1
+    },
+    {
+      "variant": "鎔",
+      "standard": "融",
+      "count": 1
+    },
+    {
+      "variant": "遊",
+      "standard": "游",
+      "count": 1
+    },
+    {
+      "variant": "劫",
+      "standard": "劫",
+      "count": 1
+    },
+    {
+      "variant": "瀾",
+      "standard": "濫",
+      "count": 1
+    },
+    {
+      "variant": "練",
+      "standard": "鍊",
+      "count": 1
+    },
+    {
+      "variant": "修",
+      "standard": "脩",
+      "count": 1
+    },
+    {
+      "variant": "汹",
+      "standard": "洶",
+      "count": 1
+    },
+    {
+      "variant": "鼈",
+      "standard": "鱉",
+      "count": 1
+    },
+    {
+      "variant": "洒",
+      "standard": "灑",
+      "count": 1
+    },
+    {
+      "variant": "像",
+      "standard": "相",
+      "count": 1
+    },
+    {
+      "variant": "壳",
+      "standard": "殼",
+      "count": 1
+    }
+  ]
+}

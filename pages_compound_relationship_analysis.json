@@ -1,0 +1,171 @@
+{
+  "total_records": 727,
+  "perfect_matches": 709,
+  "mismatched_count": 18,
+  "mismatched_records": [
+    {
+      "rec_id": "621",
+      "pages_count": 3,
+      "compound_count": 32,
+      "discrepancy": -29,
+      "title": "論蘇俄政變及國際和戰局勢 （又題：論蘇俄政變）"
+    },
+    {
+      "rec_id": "426",
+      "pages_count": 3,
+      "compound_count": 19,
+      "discrepancy": -16,
+      "title": "縱談世界和戰局勢"
+    },
+    {
+      "rec_id": "410",
+      "pages_count": 4,
+      "compound_count": 18,
+      "discrepancy": -14,
+      "title": "中央大學之最近四年"
+    },
+    {
+      "rec_id": "378",
+      "pages_count": 2,
+      "compound_count": 10,
+      "discrepancy": -8,
+      "title": "唯物史觀的歷史哲學和歷史哲學的民生主義"
+    },
+    {
+      "rec_id": "379",
+      "pages_count": 2,
+      "compound_count": 10,
+      "discrepancy": -8,
+      "title": "德蘇關係之史的回顧"
+    },
+    {
+      "rec_id": "502",
+      "pages_count": 2,
+      "compound_count": 10,
+      "discrepancy": -8,
+      "title": "血染山河中之重大勝利"
+    },
+    {
+      "rec_id": "404",
+      "pages_count": 6,
+      "compound_count": 12,
+      "discrepancy": -6,
+      "title": "近代西洋思想自由的進化"
+    },
+    {
+      "rec_id": "461",
+      "pages_count": 5,
+      "compound_count": 11,
+      "discrepancy": -6,
+      "title": "知識的責任"
+    },
+    {
+      "rec_id": "191",
+      "pages_count": 2,
+      "compound_count": 7,
+      "discrepancy": -5,
+      "title": "訪問一個哲人——韋爾斯"
+    },
+    {
+      "rec_id": "465",
+      "pages_count": 3,
+      "compound_count": 7,
+      "discrepancy": -4,
+      "title": "炸藥庫中的火星──捷克問題"
+    },
+    {
+      "rec_id": "633",
+      "pages_count": 2,
+      "compound_count": 6,
+      "discrepancy": -4,
+      "title": "回憶尹仲容先生"
+    },
+    {
+      "rec_id": "8",
+      "pages_count": 2,
+      "compound_count": 5,
+      "discrepancy": -3,
+      "title": "讀標準的書籍寫負責的文字"
+    },
+    {
+      "rec_id": "95",
+      "pages_count": 3,
+      "compound_count": 6,
+      "discrepancy": -3,
+      "title": "解放與改造"
+    },
+    {
+      "rec_id": "29",
+      "pages_count": 2,
+      "compound_count": 3,
+      "discrepancy": -1,
+      "title": "囘憶辜鴻銘先生"
+    },
+    {
+      "rec_id": "30",
+      "pages_count": 2,
+      "compound_count": 3,
+      "discrepancy": -1,
+      "title": "簡體字之提倡甚為必要"
+    },
+    {
+      "rec_id": "98",
+      "pages_count": 2,
+      "compound_count": 3,
+      "discrepancy": -1,
+      "title": "從墨跡中體認到的黃克強先生"
+    },
+    {
+      "rec_id": "138",
+      "pages_count": 1,
+      "compound_count": 2,
+      "discrepancy": -1,
+      "title": "看過設計委員會所提「收復大陸土地政策綱領草案」以後，我以很懇切而沉痛的心情，貢獻幾句話："
+    },
+    {
+      "rec_id": "161",
+      "pages_count": 3,
+      "compound_count": 4,
+      "discrepancy": -1,
+      "title": "偉大與崇高：敬獻於吾師 蔡先生之靈"
+    }
+  ],
+  "discrepancy_analysis": {
+    "-3": [
+      "8",
+      "95"
+    ],
+    "-1": [
+      "29",
+      "30",
+      "98",
+      "138",
+      "161"
+    ],
+    "-5": [
+      "191"
+    ],
+    "-8": [
+      "378",
+      "379",
+      "502"
+    ],
+    "-6": [
+      "404",
+      "461"
+    ],
+    "-14": [
+      "410"
+    ],
+    "-16": [
+      "426"
+    ],
+    "-4": [
+      "465",
+      "633"
+    ],
+    "-29": [
+      "621"
+    ]
+  }
+}

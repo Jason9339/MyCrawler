@@ -1,0 +1,92 @@
+================================================================================
+LCLMA METADATA PAGES STATISTICS ANALYSIS REPORT
+================================================================================
+
+📊 BASIC STATISTICS
+--------------------------------------------------
+Total Records (recs): 727
+Total Pages: 2,149
+Average Pages per Record: 2.96
+
+📈 PAGES DISTRIBUTION ANALYSIS
+--------------------------------------------------
+Single-page Records (1 page): 202 (27.8%)
+Multi-page Records (>1 page): 525 (72.2%)
+Zero-page Records (0 pages): 0 (0.0%)
+
+📋 DETAILED PAGES DISTRIBUTION
+--------------------------------------------------
+    1 pages:  202 records ( 27.8%)
+    2 pages:  254 records ( 34.9%)
+    3 pages:  103 records ( 14.2%)
+    4 pages:   50 records (  6.9%)
+    5 pages:   36 records (  5.0%)
+    6 pages:   25 records (  3.4%)
+    7 pages:   11 records (  1.5%)
+    8 pages:   16 records (  2.2%)
+    9 pages:    4 records (  0.6%)
+   10 pages:    6 records (  0.8%)
+   11 pages:    4 records (  0.6%)
+   12 pages:    3 records (  0.4%)
+   13 pages:    2 records (  0.3%)
+   14 pages:    3 records (  0.4%)
+   15 pages:    2 records (  0.3%)
+   17 pages:    2 records (  0.3%)
+   18 pages:    1 records (  0.1%)
+   19 pages:    1 records (  0.1%)
+   21 pages:    1 records (  0.1%)
+   29 pages:    1 records (  0.1%)
+
+🔗 COMPOUND ITEM COUNT DISTRIBUTION
+--------------------------------------------------
+    1 compound items:  201 records ( 27.6%)
+    2 compound items:  246 records ( 33.8%)
+    3 compound items:  101 records ( 13.9%)
+    4 compound items:   50 records (  6.9%)
+    5 compound items:   36 records (  5.0%)
+    6 compound items:   26 records (  3.6%)
+    7 compound items:   13 records (  1.8%)
+    8 compound items:   16 records (  2.2%)
+    9 compound items:    4 records (  0.6%)
+   10 compound items:    9 records (  1.2%)
+   11 compound items:    5 records (  0.7%)
+   12 compound items:    4 records (  0.6%)
+   13 compound items:    2 records (  0.3%)
+   14 compound items:    3 records (  0.4%)
+   15 compound items:    2 records (  0.3%)
+  ... and 6 more compound count categories
+
+🏆 TOP 20 RECORDS WITH MOST PAGES
+--------------------------------------------------
+ 1. rec_629:  29 pages - 序言—從墨蹟中體認到的黃克強先生—
+ 2. rec_645:  21 pages - 美國大選擧［舉］與新政局
+ 3. rec_370:  19 pages - 從世界現勢討論蘇俄的戰略與政略
+ 4. rec_380:  18 pages - 史觀
+ 5. rec_398:  17 pages - 美國大選擧［舉］與新政局
+ 6. rec_464:  17 pages - 民族與地理環境
+ 7. rec_143:  15 pages - 人生的意義和價值
+ 8. rec_420:  15 pages - 我們要徹底了解三民主義，當認識三民主義的哲學基礎……
+ 9. rec_140:  14 pages - 蘇俄研究
+10. rec_403:  14 pages - 轉變青年的思想
+11. rec_450:  14 pages - 中國若要有科學科學應當先說中國話
+12. rec_130:  13 pages - 對於青年朋友們，我不敢說是在「領導」
+13. rec_178:  13 pages - 從國內國外現勢看抗戰建國之前途
+14. rec_10:  12 pages - 政大的誕生與成長（又題：不曾磨滅的心痕─囘［回］想到三分之一世紀以前）
+15. rec_179:  12 pages - 國際現勢與中國抗戰
+16. rec_610:  12 pages - 「吳稚暉先生墨蹟」導言
+17. rec_417:  11 pages - 看過設計委員會所提「收復大陸土地政策綱領草案」以後，我以很懇切而沉痛的心情，貢獻幾句話：
+18. rec_429:  11 pages - 再談世界和戰局勢
+19. rec_628:  11 pages - 俄帝壓迫下中國疆域的變色
+20. rec_639:  11 pages - 託名文學，滋養漢奸
+
+📊 SUMMARY STATISTICS
+--------------------------------------------------
+Minimum pages per record: 1
+Maximum pages per record: 29
+Median pages per record: 2
+Most common pages count: 2 pages
+Average pages for multi-page records: 3.71
+
+================================================================================
+Analysis completed successfully!
+================================================================================

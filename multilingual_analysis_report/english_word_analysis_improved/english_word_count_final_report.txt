@@ -1,0 +1,61 @@
+LCLMA ENGLISH WORD COUNT ANALYSIS - FINAL REPORT
+============================================================
+
+PROCESSING SUMMARY:
+--------------------
+Records with Latin characters: 187
+Records successfully processed: 187
+Records with fulltext extracted: 187
+Records with English words found: 180
+Processing success rate: 100.0%
+
+🎯 FINAL ENGLISH WORD COUNT RESULTS:
+----------------------------------------
+TOTAL ENGLISH WORDS: 4174
+Total unique English words: 2640
+Average words per record: 23.2
+
+MOST COMMON ENGLISH WORDS:
+------------------------------
+ 1. intellectual         :  14 occurrences
+ 2. history              :  13 occurrences
+ 3. social               :  12 occurrences
+ 4. james                :  11 occurrences
+ 5. national             :  11 occurrences
+ 6. war                  :  11 occurrences
+ 7. china                :  10 occurrences
+ 8. new                  :  10 occurrences
+ 9. is                   :  10 occurrences
+10. man                  :  10 occurrences
+11. or                   :  10 occurrences
+12. de                   :  10 occurrences
+13. political            :   9 occurrences
+14. einstein             :   9 occurrences
+15. state                :   9 occurrences
+16. des                  :   8 occurrences
+17. ernest               :   8 occurrences
+18. mill                 :   8 occurrences
+19. prof                 :   8 occurrences
+20. john                 :   8 occurrences
+
+WORD LENGTH DISTRIBUTION:
+-------------------------
+ 2 letters:   46 unique words
+ 3 letters:  135 unique words
+ 4 letters:  269 unique words
+ 5 letters:  391 unique words
+ 6 letters:  410 unique words
+ 7 letters:  421 unique words
+ 8 letters:  304 unique words
+ 9 letters:  246 unique words
+10 letters:  176 unique words
+11 letters:  100 unique words
+12 letters:   64 unique words
+13 letters:   37 unique words
+14 letters:   20 unique words
+15 letters:    6 unique words
+16 letters:    5 unique words
+17 letters:    6 unique words
+18 letters:    2 unique words
+19 letters:    1 unique words
+20 letters:    1 unique words

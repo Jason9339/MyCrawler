@@ -1,0 +1,84 @@
+# 多語言內容分析摘要
+# 註：排除空格、換行符等控制字符，只統計有意義的其他語言文字
+
+總處理檔案數：727
+包含全文檔案數：726
+包含其他語言文字的記錄數：188
+多語言比例：25.90%
+
+## 所有字符系統分布統計（包含空格等）
+Chinese: 1,464,894 個字符
+Chinese_Punctuation: 239,262 個字符
+Latin: 34,145 個字符
+Other_Zs: 15,350 個字符
+ASCII_Punctuation: 12,861 個字符
+Other_Cc: 7,164 個字符
+Other_Pd: 1,005 個字符
+Other_So: 865 個字符
+Digit: 448 個字符
+Other_Nd: 356 個字符
+Other_Pf: 252 個字符
+Other_Nl: 224 個字符
+Other_Pi: 203 個字符
+Other_Po: 65 個字符
+Other_No: 64 個字符
+Other_Lu: 11 個字符
+Other_Ll: 10 個字符
+Katakana: 2 個字符
+Other_Ps: 2 個字符
+Other_Pe: 2 個字符
+Other_Sk: 1 個字符
+Greek: 1 個字符
+
+## 最常見的有意義非中文字符（前50）
+# 排除空格、換行符等控制字符
+e (U+0065, Latin): 3523 次
+a (U+0061, Latin): 2720 次
+i (U+0069, Latin): 2654 次
+n (U+006E, Latin): 2494 次
+o (U+006F, Latin): 2471 次
+r (U+0072, Latin): 2172 次
+t (U+0074, Latin): 2122 次
+s (U+0073, Latin): 1867 次
+l (U+006C, Latin): 1557 次
+c (U+0063, Latin): 1083 次
+h (U+0068, Latin): 1065 次
+u (U+0075, Latin): 942 次
+d (U+0064, Latin): 890 次
+m (U+006D, Latin): 707 次
+g (U+0067, Latin): 621 次
+p (U+0070, Latin): 531 次
+y (U+0079, Latin): 522 次
+f (U+0066, Latin): 451 次
+C (U+0043, Latin): 406 次
+S (U+0053, Latin): 376 次
+P (U+0050, Latin): 310 次
+b (U+0062, Latin): 298 次
+T (U+0054, Latin): 292 次
+v (U+0076, Latin): 276 次
+M (U+004D, Latin): 263 次
+A (U+0041, Latin): 262 次
+B (U+0042, Latin): 258 次
+k (U+006B, Latin): 245 次
+w (U+0077, Latin): 238 次
+E (U+0045, Latin): 229 次
+H (U+0048, Latin): 228 次
+L (U+004C, Latin): 211 次
+R (U+0052, Latin): 200 次
+I (U+0049, Latin): 192 次
+W (U+0057, Latin): 185 次
+G (U+0047, Latin): 183 次
+D (U+0044, Latin): 164 次
+F (U+0046, Latin): 148 次
+N (U+004E, Latin): 127 次
+J (U+004A, Latin): 98 次
+V (U+0056, Latin): 92 次
+O (U+004F, Latin): 91 次
+K (U+004B, Latin): 73 次
+z (U+007A, Latin): 66 次
+x (U+0078, Latin): 64 次
+U (U+0055, Latin): 52 次
+Y (U+0059, Latin): 34 次
+X (U+0058, Latin): 26 次
+q (U+0071, Latin): 22 次
+j (U+006A, Latin): 21 次
